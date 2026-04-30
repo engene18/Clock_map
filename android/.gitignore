@@ -1,0 +1,33 @@
+# Flutter specific
+.dart_tool/
+.pub/
+build/
+**/pubspec.lock
+**/pubspec_overrides.yaml
+**/pubspec.g.dart
+**/lib/generated_plugin_registrant.dart
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.lock
+*.log
+*.swp
+*.swo
+*~
+
+# OS generated
+DS_Store
+Thumbs.db
+
+# Other
+**/windows/
+**/linux/
+**/macos/
+**/web/
+**/test/
+**/coverage/
+**/android/key.properties
+**/android/app/debug.keystore
+**/android/app/google-services.json
